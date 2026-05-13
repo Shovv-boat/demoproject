@@ -1,2 +1,2 @@
-echo "welcome to the project demo"
+echo "welcome to the project demo."
 
